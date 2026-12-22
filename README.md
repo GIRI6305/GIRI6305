@@ -1,46 +1,26 @@
-
 # Hi, I'm Dasthagiri 👋
 
-### Aspiring AI/ML Engineer | Machine Learning | NLP | GenAI | Computer Vision
+### Aspiring AI/ML Engineer | Python | Machine Learning | NLP | Computer Vision
 
-I'm a Computer Science graduate focused on building practical AI and Machine Learning applications.
+I build practical software projects focused on machine learning, computer vision, and backend development. My current focus is developing a strong foundation in applied AI/ML and presenting projects with clear, reproducible documentation.
 
-I enjoy working with Python, exploring machine learning algorithms, developing NLP applications, and building computer vision projects.
+## Featured AI/ML Projects
 
-### What I Work With
+- **[JobSafe](https://github.com/GIRI6305/jobsafe-project)** — Flask application that classifies job advertisements using TF-IDF text features and Logistic Regression.
+- **[Real-Time Emotion Detection](https://github.com/GIRI6305/emotion_detection)** — webcam-based face detection with emotion analysis using OpenCV and DeepFace.
+- **[Smart Attendance System](https://github.com/GIRI6305/smart_attendance_system)** — Streamlit interface for face registration, face-encoding generation, live recognition, and CSV attendance records.
 
-- **Programming:** Python, Java, SQL
-- **Machine Learning:** Scikit-learn, Pandas, NumPy
-- **NLP:** TF-IDF, Text Classification, Logistic Regression
-- **Computer Vision:** OpenCV, DeepFace
-- **Application Development:** Flask, Streamlit
-- **Backend Foundations:** REST APIs, Spring Boot, MySQL
-- **Currently Learning:** PyTorch and Convolutional Neural Networks
+## Technical Skills
 
-### Featured Projects
+- **Languages:** Python, Java, JavaScript, SQL
+- **AI/ML:** scikit-learn, TF-IDF, Logistic Regression, DeepFace, face recognition
+- **Computer Vision:** OpenCV, webcam-based image processing
+- **Backend & Web:** Flask, Streamlit, Spring Boot, REST APIs, React
+- **Tools & Data:** Git, GitHub, MySQL, pandas, NumPy
 
-#### 1. JobSafe – Fake Job Posting Detection
-A machine learning application that identifies potentially fraudulent job postings using text-based classification.
+## Connect
 
-- TF-IDF feature extraction
-- Logistic Regression
-- Flask application
-- Model evaluation with attention to class imbalance and fraud detection recall
+- [LinkedIn](https://www.linkedin.com/in/dasthagiri-g/)
+- [Portfolio](https://giri6305.github.io/ml-lab-notebook)
 
-#### 2. Emotion Detection
-A computer vision application exploring facial expression classification using OpenCV and DeepFace.
-
-#### 3. Smart Attendance System
-A face-recognition-based attendance application with a Streamlit dashboard.
-
-### Background
-
-I also have a foundation in Java development, REST APIs, databases, and backend application development.
-
-I'm currently focused on strengthening my machine learning fundamentals and building reliable, practical AI applications.
-
-### Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/dasthagiri-g/
-- Portfolio: https://giri6305.github.io/ml-lab-notebook
-- GitHub: https://github.com/GIRI6305
+*Project descriptions reflect the code currently published in the linked repositories. Model performance metrics are intentionally omitted unless they are reproducibly documented.*
